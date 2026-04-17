@@ -16,7 +16,7 @@ It lets you play `.wav` songs, stop music, and manage playback with **Undo** and
 ---
 
 ## 🗂️ Project Structure
-Music-Player-Using-C-/
+Music-Player-Using-C++/
 │
 ├── main.cpp # C++ code
 ├── sample-1s.wav # Test song
